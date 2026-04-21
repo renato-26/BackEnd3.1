@@ -764,3 +764,7 @@ def export_liquidaciones_excel(request):
     resp["Content-Disposition"] = 'attachment; filename="mis_liquidaciones.xlsx"'
     wb.save(resp)
     return resp
+
+
+def galeria(request):
+    return render(request, 'rrhh/galeria.html')

@@ -52,7 +52,7 @@ document.getElementById('frmLogin').addEventListener('submit', async (e)=>{
       return;
     }
     // redirección por rol
-    window.location.href = (data.user.rol === 'admin') ? '/dashboard-admin/' : '/dashboard/';
+    window.location.href = '/galeria/';
   } catch (e) {
     msg.textContent = 'Error de conexión';
   } finally {

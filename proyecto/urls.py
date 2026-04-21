@@ -11,6 +11,7 @@ from core import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('galeria/', views.galeria, name='galeria'),    
 
     # Páginas
     path('', v.login_page, name='login_page'),
